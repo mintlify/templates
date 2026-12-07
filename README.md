@@ -34,3 +34,6 @@ Always check the [Mintlify documentation](https://mintlify.com/docs) for the lat
 - **Product Guide** ([source](./product-guide/), [preview](https://product-guide-starter.mintlify.app))
 
   A product guide site designed for multi-product documentation. Includes a landing page and product selector to switch between different product guides.
+- **Empty** ([source](./empty/))
+
+  A minimal starting point: one page with setup notes for configuration, navigation, and writing content, plus `docs.json` and logo and favicon assets.
