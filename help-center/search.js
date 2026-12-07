@@ -1,38 +1,20 @@
 (function () {
-  function getSearchEntryButton() {
-    var desktop = document.getElementById('search-bar-entry');
-    if (desktop instanceof HTMLElement && desktop.offsetParent !== null) {
-      return desktop;
+  function getVisibleLayoutItem(item) {
+    var all = document.querySelectorAll('[data-layout-item="' + item + '"]');
+    for (var i = 0; i < all.length; i++) {
+      if (all[i] instanceof HTMLElement && all[i].offsetParent !== null) {
+        return all[i];
+      }
     }
-    var mobile = document.getElementById('search-bar-entry-mobile');
-    if (mobile instanceof HTMLElement) {
-      return mobile;
-    }
-    return desktop instanceof HTMLElement ? desktop : null;
-  }
-
-  function getAssistantEntryButton() {
-    var desktop = document.getElementById('assistant-entry');
-    if (desktop instanceof HTMLElement && desktop.offsetParent !== null) {
-      return desktop;
-    }
-    var mobile = document.getElementById('assistant-entry-mobile');
-    if (mobile instanceof HTMLElement && mobile.offsetParent !== null) {
-      return mobile;
-    }
-    if (desktop instanceof HTMLElement) {
-      return desktop;
-    }
-    var m = document.getElementById('assistant-entry-mobile');
-    return m instanceof HTMLElement ? m : null;
+    return all[0] instanceof HTMLElement ? all[0] : null;
   }
 
   function openSearch() {
-    getSearchEntryButton()?.click();
+    getVisibleLayoutItem('search-entry')?.click();
   }
 
   function openAssistant() {
-    getAssistantEntryButton()?.click();
+    getVisibleLayoutItem('assistant-entry')?.click();
   }
 
   function setNativeInputValue(input, value) {
@@ -48,7 +30,7 @@
     var maxAttempts = 40;
 
     function tryFill(attempt) {
-      var el = document.getElementById('search-input');
+      var el = document.querySelector('[data-layout-item="search-input"]');
       if (el instanceof HTMLInputElement) {
         setNativeInputValue(el, term);
         el.dispatchEvent(new Event('input', { bubbles: true }));
