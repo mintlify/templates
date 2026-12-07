@@ -21,6 +21,8 @@ There are two ways to start a new Mintlify project from one of these templates:
    mint new --template help-center
    ```
 
+The templates use theme version 2 (`"themeVersion": 2` in `docs.json`).
+
 Always check the [Mintlify documentation](https://mintlify.com/docs) for the latest on components, themes, `docs.json` configuration, and the rest of the Mintlify platform.
 
 ## Templates in this repository
@@ -30,7 +32,7 @@ Always check the [Mintlify documentation](https://mintlify.com/docs) for the lat
   A help-center style landing page: centered hero, search entry, and card grids for category pages and articles. Includes `style.css` for card layout, `search.js` for opening Mintlify search from a custom trigger, example section pages, and `docs.json` plus logo and favicon assets.
 - **Knowledge Base** ([source](./knowledge-base/), [preview](https://knowledge-base-starter.mintlify.app))
 
-  An internal knowledge base including a landing page with department cards, plus example content sections for onboarding, different departments, and policies. Includes `style.css` for table-of-contents styling, a full multi-section navigation in `docs.json`, and logo and favicon assets.
+  An internal knowledge base including a landing page with department cards, plus example content sections for onboarding, different departments, and policies. Includes `style.css` for the textured feature cards on the landing page, a full multi-section navigation in `docs.json`, and logo and favicon assets.
 - **Product Guide** ([source](./product-guide/), [preview](https://product-guide-starter.mintlify.app))
 
   A product guide site designed for multi-product documentation. Includes a landing page and product selector to switch between different product guides.
