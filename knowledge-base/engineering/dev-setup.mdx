@@ -17,7 +17,7 @@ Before you start, make sure you have:
 
 Run the bootstrap script — your tech lead will share the link on your first day:
 
-```bash
+```bash inline
 /bin/bash -c "$(curl -fsSL https://setup.yourcompany.com/bootstrap.sh)"
 ```
 
@@ -36,7 +36,7 @@ If `git clone` fails with a permission error, your SSH key isn't authorized. Ask
 
 Each repo has a `.env.example` in the root. Copy it:
 
-```bash
+```bash inline
 cp .env.example .env.local
 ```
 
@@ -56,7 +56,7 @@ The app should be running at `http://localhost:3000`. If you hit errors, check t
 
 Run the test suite to confirm everything is wired up:
 
-```bash
+```bash inline
 npm test
 ```
 
