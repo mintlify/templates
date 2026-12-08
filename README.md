@@ -21,7 +21,7 @@ There are two ways to start a new Mintlify project from one of these templates:
    mint new --template help-center
    ```
 
-The templates use theme version 2 (`"themeVersion": 2` in `docs.json`).
+The templates use theme version 2 (`"version": 2` in `docs.json`).
 
 Always check the [Mintlify documentation](https://mintlify.com/docs) for the latest on components, themes, `docs.json` configuration, and the rest of the Mintlify platform.
 
